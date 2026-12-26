@@ -10,11 +10,11 @@ This project provides aggregated IP blocklists for inbound and outbound traffic,
 
 ## Live Statistics
 
-![Inbound IPs](https://img.shields.io/badge/Inbound_IPs-16.3M-red?style=flat-square) ![Outbound IPs](https://img.shields.io/badge/Outbound_IPs-136.2K-orange?style=flat-square) ![Total IPs](https://img.shields.io/badge/Total_IPs-16.5M-blue?style=flat-square) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--26-green?style=flat-square)
+![Inbound IPs](https://img.shields.io/badge/Inbound_IPs-16.3M-red?style=flat-square) ![Outbound IPs](https://img.shields.io/badge/Outbound_IPs-135.7K-orange?style=flat-square) ![Total IPs](https://img.shields.io/badge/Total_IPs-16.5M-blue?style=flat-square) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--26-green?style=flat-square)
 
-- **Inbound Blocklist**: 1,198,745 networks/IPs covering 16,325,762 individual IP addresses
-- **Outbound Blocklist**: 136,160 networks/IPs covering 136,160 individual IP addresses
-- **Total Coverage**: 16,461,922 individual IP addresses
+- **Inbound Blocklist**: 1,203,813 networks/IPs covering 16,330,830 individual IP addresses
+- **Outbound Blocklist**: 135,668 networks/IPs covering 135,668 individual IP addresses
+- **Total Coverage**: 16,466,498 individual IP addresses
 
 ## Files
 
@@ -58,4 +58,4 @@ This blocklist is aggregated from the following reputable sources:
 
 ---
 
-*This README is automatically updated by the update script on 2026-12-26 04:14:44 UTC.*
+*This README is automatically updated by the update script on 2026-12-26 12:17:57 UTC.*
